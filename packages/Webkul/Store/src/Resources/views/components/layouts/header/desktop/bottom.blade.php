@@ -322,11 +322,11 @@
                                 <p class="hover:bg-[#1d2124] inline-block px-5 font-medium text-navyBlue">
                                     <a
                                         :href="secondLevelCategory.url"
-                                        class="inline-block uppercase"
+                                        class="uppercase"
                                     >
                                         @{{ secondLevelCategory.name }}
                                     </a>
-                                </p>
+                                </p
 
                                 <ul
                                     class="grid grid-cols-[1fr] gap-3"
