@@ -319,7 +319,7 @@
                             v-for="pairCategoryChildren in pairCategoryChildren(category)"
                         >
                             <template v-for="secondLevelCategory in pairCategoryChildren">
-                                <p class="hover:bg-[#1d2124] font-medium text-navyBlue">
+                                <p class="hover:bg-[#1d2124] pt-4 pb-2 font-medium text-navyBlue">
                                     <a
                                         :href="secondLevelCategory.url"
                                         class="inline-block px-5 uppercase"
