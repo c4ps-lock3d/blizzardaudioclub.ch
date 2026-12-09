@@ -315,7 +315,7 @@
                 >
                     <div class="aigns flex justify-between gap-x-[70px]">
                         <div
-                            class="grid w-full min-w-max max-w-[150px] flex-auto grid-cols-[1fr] content-start gap-5"
+                            class="grid w-full min-w-max flex-auto grid-cols-[1fr] content-start"
                             v-for="pairCategoryChildren in pairCategoryChildren(category)"
                         >
                             <template v-for="secondLevelCategory in pairCategoryChildren">
