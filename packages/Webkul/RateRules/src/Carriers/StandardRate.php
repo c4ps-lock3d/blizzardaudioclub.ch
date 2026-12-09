@@ -97,33 +97,33 @@ class StandardRate extends AbstractShipping
             }
         } elseif ($cart->shipping_address->country == 'AD' or $cart->shipping_address->country == 'AL' or $cart->shipping_address->country == 'AM' or $cart->shipping_address->country == 'AT' or $cart->shipping_address->country == 'AX' or $cart->shipping_address->country == 'AZ' or $cart->shipping_address->country == 'BA' or$cart->shipping_address->country == 'BE' or $cart->shipping_address->country == 'BG' or $cart->shipping_address->country == 'BY' or $cart->shipping_address->country == 'CY' or $cart->shipping_address->country == 'CZ' or $cart->shipping_address->country == 'DE' or $cart->shipping_address->country == 'DK' or $cart->shipping_address->country == 'EE' or $cart->shipping_address->country == 'ES' or $cart->shipping_address->country == 'FI' or $cart->shipping_address->country == 'FO' or $cart->shipping_address->country == 'FR' or $cart->shipping_address->country == 'GB' or $cart->shipping_address->country == 'GE' or $cart->shipping_address->country == 'GG' or $cart->shipping_address->country == 'GI' or $cart->shipping_address->country == 'GR' or $cart->shipping_address->country == 'HR' or $cart->shipping_address->country == 'HU' or $cart->shipping_address->country == 'IE' or $cart->shipping_address->country == 'IM' or $cart->shipping_address->country == 'IS' or $cart->shipping_address->country == 'IT' or $cart->shipping_address->country == 'JE' or $cart->shipping_address->country == 'KZ' or $cart->shipping_address->country == 'LI' or $cart->shipping_address->country == 'LT' or $cart->shipping_address->country == 'LU' or $cart->shipping_address->country == 'LV' or $cart->shipping_address->country == 'MC' or $cart->shipping_address->country == 'MD' or $cart->shipping_address->country == 'ME' or $cart->shipping_address->country == 'MK' or $cart->shipping_address->country == 'MT' or $cart->shipping_address->country == 'NL' or $cart->shipping_address->country == 'NO' or $cart->shipping_address->country == 'PL' or $cart->shipping_address->country == 'PT' or $cart->shipping_address->country == 'RO' or $cart->shipping_address->country == 'RS' or $cart->shipping_address->country == 'RU' or $cart->shipping_address->country == 'SE' or $cart->shipping_address->country == 'SI' or $cart->shipping_address->country == 'SJ' or $cart->shipping_address->country == 'SK' or $cart->shipping_address->country == 'SM' or $cart->shipping_address->country == 'TR' or $cart->shipping_address->country == 'UA' or $cart->shipping_address->country == 'VA' or $cart->shipping_address->country == 'XK') {
             if ($itemweight < 0.25){
-                $cartShippingRate->base_price += 8.00;
-                $cartShippingRate->price += 8.00;
+                $cartShippingRate->base_price += 10.00;
+                $cartShippingRate->price += 10.00;
             } elseif ($itemweight < 0.5){
-                $cartShippingRate->base_price += 12.00;
-                $cartShippingRate->price += 12.00;
+                $cartShippingRate->base_price += 14.00;
+                $cartShippingRate->price += 14.00;
             } elseif ($itemweight < 2){
-                $cartShippingRate->base_price += 26.00;
-                $cartShippingRate->price += 26.00;
+                $cartShippingRate->base_price += 28.00;
+                $cartShippingRate->price += 28.00;
             } else {
-                $cartShippingRate->base_price += 49.00;
-                $cartShippingRate->price += 49.00;
+                $cartShippingRate->base_price += 51.00;
+                $cartShippingRate->price += 51.00;
             }
         } 
         else {
             if ($itemweight < 0.25){
-                $cartShippingRate->base_price += 12.00;
-                $cartShippingRate->price += 12.00;
+                $cartShippingRate->base_price += 17.00;
+                $cartShippingRate->price += 17.00;
             } elseif ($itemweight < 0.5){
-                $cartShippingRate->base_price += 21.00;
-                $cartShippingRate->price += 21.00;
+                $cartShippingRate->base_price += 26.00;
+                $cartShippingRate->price += 26.00;
 
             } elseif ($itemweight < 2){
-                $cartShippingRate->base_price += 45.00;
-                $cartShippingRate->price += 45.00;
+                $cartShippingRate->base_price += 51.00;
+                $cartShippingRate->price += 51.00;
             } else {
-                $cartShippingRate->base_price += 92.00;
-                $cartShippingRate->price += 92.00;
+                $cartShippingRate->base_price += 97.00;
+                $cartShippingRate->price += 97.00;
             }
         } 
         return $cartShippingRate;
