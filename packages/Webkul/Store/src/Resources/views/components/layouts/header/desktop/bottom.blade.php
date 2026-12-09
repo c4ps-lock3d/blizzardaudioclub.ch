@@ -320,7 +320,10 @@
                         >
                             <template v-for="secondLevelCategory in pairCategoryChildren">
                                 <p class="font-medium text-navyBlue">
-                                    <a :href="secondLevelCategory.url">
+                                    <a
+                                        :href="secondLevelCategory.url"
+                                        class="inline-block px-5 uppercase"
+                                    >
                                         @{{ secondLevelCategory.name }}
                                     </a>
                                 </p>
