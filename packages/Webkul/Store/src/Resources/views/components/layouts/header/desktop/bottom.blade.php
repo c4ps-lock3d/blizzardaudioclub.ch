@@ -319,14 +319,14 @@
                             v-for="pairCategoryChildren in pairCategoryChildren(category)"
                         >
                             <template v-for="secondLevelCategory in pairCategoryChildren">
-                                <div class="hover:bg-[#1d2124] pl-9 pr-9 pt-4 pb-2">
+                                <p class="hover:bg-[#1d2124] pl-9 pr-9 pt-4 pb-2">
                                     <a
                                         :href="secondLevelCategory.url"
-                                        class="inline-block px-5 uppercase"
+                                        class="inline-block uppercase"
                                     >
                                         @{{ secondLevelCategory.name }}
                                     </a>
-                                </div>
+                                </p>
 
                                 <ul
                                     class="grid grid-cols-[1fr] gap-3"
