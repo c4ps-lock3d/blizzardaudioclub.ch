@@ -148,6 +148,21 @@
                     container.appendChild(iframe);
                 });
             }
+            //function loadYoutubeVideos() {
+            //    const containers = document.querySelectorAll('[data-youtube-token]');
+            //    containers.forEach(container => {
+            //        const token = container.getAttribute('data-youtube-token');
+            //        const iframe = document.createElement('iframe');
+            //        iframe.src = `https://www.youtube-nocookie.com/embed/${token}?si=DCmthf-j1ajhYQmw`;
+            //        iframe.title = 'YouTube video player';
+            //        iframe.frameborder = '0';
+            //        iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+            //        iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+            //        iframe.allowFullscreen = true;
+            //        iframe.className = 'rounded-lg border border-black w-full aspect-video';
+            //        iframe.loading = 'lazy';
+            //        container.appendChild(iframe);
+            //    });
 
             // Attendre que la page soit COMPLÈTEMENT chargée, puis ajouter un délai pour laisser Vue finir
             window.addEventListener('load', function() {
