@@ -30,6 +30,15 @@
                     alt="{{ config('app.name') }}"   
                     class="mb-6"   
                 >
+                <!--<span class="fa-stack mr-2">
+                    <a href="https://blizzardaudioclub.bandcamp.com/" target="_blank" class="fab fa-bandcamp fa-2x fa-inverse"></a>
+                </span>
+                <span class="fa-stack mr-2">
+                    <a href="https://instagram.com/blizzardaudioclub" target="_blank" class="fab fa-instagram fa-2x fa-inverse"></a>
+                </span>
+                <span class="fa-stack">
+                    <a href="https://youtube.com/c/blizzardaudioclub" target="_blank" class="fab fa-youtube fa-2x fa-inverse"></a>
+                </span>-->
             </ul>
         </div>
         <div class="flex flex-wrap ml-8 items-start gap-24 max-1180:gap-6 max-1060:hidden">
