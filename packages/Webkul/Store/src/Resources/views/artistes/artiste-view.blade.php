@@ -140,7 +140,7 @@
                 containers.forEach(container => {
                     const token = container.getAttribute('data-youtube-token');
                     const iframe = document.createElement('iframe');
-                    iframe.src = `https://indymotion.fr/videos/embed/dSPr4aASp12dTSB55m78Nh?warningTitle=0&amp;peertubeLink=0`;
+                    iframe.src = `https://indymotion.fr/videos/embed/${token}?warningTitle=0&amp;peertubeLink=0`;
                     iframe.title = 'PeerTube video player';
                     iframe.frameborder = '0';
                     iframe.allow = 'fullscreen';
