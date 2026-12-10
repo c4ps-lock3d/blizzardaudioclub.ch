@@ -318,7 +318,16 @@
                             class="grid w-full min-w-max flex-auto grid-cols-[1fr] content-start"
                             v-for="pairCategoryChildren in pairCategoryChildren(category)"
                         >
+                                <p class="hover:bg-[#1d2124] pl-9 pr-9 pt-4 pb-2">
+                                    <a
+                                        href="https://blizzardaudioclub.ch/merchandising"
+                                        class="inline-block uppercase"
+                                    >
+                                        TOUS
+                                    </a>
+                                </p>
                             <template v-for="secondLevelCategory in pairCategoryChildren">
+
                                 <p class="hover:bg-[#1d2124] pl-9 pr-9 pt-4 pb-2">
                                     <a
                                         :href="secondLevelCategory.url"
