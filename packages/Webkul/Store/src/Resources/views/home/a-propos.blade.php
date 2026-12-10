@@ -77,11 +77,11 @@
                     <b>Mona</b>, sérigraphe de formation, est une hyperactive de la vie sociale et culturelle. C’est elle qui était derrière notre toute première série de t-shirts «BAC Classic». Amoureuse de bass-music, vous ne regretterez pas une soirée passée en club avec elle.
                 </p>
             </div>
-            <div id="backgroundCard" class="p-8 rounded-lg border border-black">
+        <!--<div id="backgroundCard" class="p-8 rounded-lg border border-black">
                 <img src="{{url('/images/sponsors/sponsor-bcne.png')}}" alt="..." style=""><br><br>
                 <img src="{{url('/images/sponsors/sponsor-canton-ne.png')}}" alt="..." style=""><br><br>
                 <img src="{{url('/images/sponsors/sponsor-loro.png')}}" alt="..." style="">
-            </div>
+            </div>-->
         </div>
     </div>
 </x-shop::layouts>
