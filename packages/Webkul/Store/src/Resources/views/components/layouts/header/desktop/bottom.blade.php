@@ -323,7 +323,7 @@
                                         href="https://blizzardaudioclub.ch/merchandising"
                                         class="inline-block uppercase"
                                     >
-                                        TOUS
+                                        TOUT AFFICHER
                                     </a>
                                 </p>
                             <template v-for="secondLevelCategory in pairCategoryChildren">
