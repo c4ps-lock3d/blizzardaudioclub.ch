@@ -140,14 +140,11 @@
                 containers.forEach(container => {
                     const token = container.getAttribute('data-youtube-token');
                     const iframe = document.createElement('iframe');
-                    iframe.src = `https://www.youtube-nocookie.com/embed/${token}?si=DCmthf-j1ajhYQmw`;
-                    iframe.title = 'YouTube video player';
+                    iframe.src = `https://indymotion.fr/videos/embed/dSPr4aASp12dTSB55m78Nh`;
+                    iframe.title = 'PeerTube video player';
                     iframe.frameborder = '0';
-                    iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
-                    iframe.referrerPolicy = 'strict-origin-when-cross-origin';
-                    iframe.allowFullscreen = true;
-                    iframe.className = 'rounded-lg border border-black w-full aspect-video';
-                    iframe.loading = 'lazy';
+                    iframe.allow = 'fullscreen';
+                    iframe.sandbox = 'allow-same-origin allow-scripts allow-popups allow-forms';
                     container.appendChild(iframe);
                 });
             }
