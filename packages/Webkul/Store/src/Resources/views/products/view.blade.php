@@ -159,7 +159,8 @@
                             <div class="flex flex-row gap-6">
                                 @foreach($product->videoclips as $videoclip)  
                                     @if(!is_null($videoclip))
-                                        <lite-youtube style="--lite-youtube-frame-shadow-visible: no;" class="rounded-lg border border-black" autoload videotitle="{!! $videoclip->name !!}" videoid="{!! $videoclip->youtubetoken !!}"></lite-youtube>
+                                        <!--<lite-youtube style="--lite-youtube-frame-shadow-visible: no;" class="rounded-lg border border-black" autoload videotitle="{!! $videoclip->name !!}" videoid="{!! $videoclip->youtubetoken !!}"></lite-youtube>-->
+                                        <iframe title="{!! $videoclip->name !!}" src="https://indymotion.fr/videos/embed/{!! $videoclip->name !!}?warningTitle=0&amp;peertubeLink=0" style="border: 0px;" allow="fullscreen" sandbox="allow-same-origin allow-scripts allow-popups allow-forms"></iframe>
                                     @endif
                                 @endforeach
                             </div>
