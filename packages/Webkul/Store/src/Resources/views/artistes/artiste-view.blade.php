@@ -142,7 +142,7 @@
                 if (!spotifyToken) return;
                 const iframe = document.createElement('iframe');
                 iframe.style.borderRadius = '12px';
-                iframe.src = `https://widget.deezer.com/widget/dark/artist/${spotifyToken}`;
+                iframe.src = `https://widget.deezer.com/widget/dark/artist/${spotifyToken}/top_tracks`;
                 iframe.width = '100%';
                 iframe.height = '300';
                 iframe.frameBorder = '0';
