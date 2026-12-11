@@ -116,22 +116,37 @@
         {!! Captcha::renderJS() !!}
         <script>document.body.style.overflow ='scroll';</script>
         <script>
+            //function loadSpotifyPlayer() {
+            //    const container = document.getElementById('embed-iframe');
+            //    if (!container) return;
+            //    
+            //    const spotifyToken = container.getAttribute('data-spotify-token');
+            //    if (!spotifyToken) return;
+            //    
+            //    const iframe = document.createElement('iframe');
+            //    iframe.style.borderRadius = '12px';
+            //    iframe.src = `https://open.spotify.com/embed/artist/${spotifyToken}?utm_source=generator`;
+            //    iframe.width = '100%';
+            //    iframe.height = '352';
+            //    iframe.frameBorder = '0';
+            //    iframe.allow = 'autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture';
+            //    iframe.loading = 'lazy';
+            //    
+            //    container.appendChild(iframe);
+            //}
+
             function loadSpotifyPlayer() {
                 const container = document.getElementById('embed-iframe');
                 if (!container) return;
-                
                 const spotifyToken = container.getAttribute('data-spotify-token');
                 if (!spotifyToken) return;
-                
                 const iframe = document.createElement('iframe');
                 iframe.style.borderRadius = '12px';
-                iframe.src = `https://open.spotify.com/embed/artist/${spotifyToken}?utm_source=generator`;
+                iframe.src = `https://widget.deezer.com/widget/dark/artist/${spotifyToken}/top_tracks`;
                 iframe.width = '100%';
-                iframe.height = '352';
+                iframe.height = '300';
                 iframe.frameBorder = '0';
-                iframe.allow = 'autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture';
-                iframe.loading = 'lazy';
-                
+                iframe.allow = 'clipboard-write; encrypted-media';
                 container.appendChild(iframe);
             }
 
