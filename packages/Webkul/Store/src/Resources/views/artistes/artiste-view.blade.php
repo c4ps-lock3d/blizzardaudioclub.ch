@@ -90,7 +90,7 @@
             @elseif($count_products >= 3)
                 <div class="col-span-2">
             @endif
-            <h1 class ="border-b text-2xl mt-[34px] mb-[18px]">ÉCOUTER</h1>
+            <h1 class ="border-b text-2xl mt-[34px] mb-[18px]">TOP TRACKS</h1>
             <div data-spotify-token="{{ $artistes->spotifyToken }}" id="embed-iframe"></div>
                 @if($count_products <= 2)
                     <div class="mt-4 grid grid-cols-2 gap-6 max-1060:grid-cols-1 max-md:gap-x-4" id="youtube-grid">
