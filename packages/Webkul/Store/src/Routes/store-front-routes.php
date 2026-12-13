@@ -46,6 +46,10 @@ Route::group(['middleware' => ['locale', 'theme', 'currency']], function () {
     Route::get('a-propos', [HomeController::class, 'aPropos'])
         ->name('store.home.a_propos')
         ->middleware('cacheResponse');
+
+    Route::get('engagements-2027', [HomeController::class, 'engagements2027'])
+        ->name('store.home.engagements-2027')
+        ->middleware('cacheResponse');
         
     Route::get('artistes/{slug}-{artistes}', [HomeController::class, 'artisteView'])
     ->where([
