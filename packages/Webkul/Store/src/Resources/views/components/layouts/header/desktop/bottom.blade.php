@@ -403,7 +403,7 @@
             >
                 <span>
                     <a href="{{ route('store.home.engagements-2027') }}"
-                       class="inline-block px-5 uppercase"
+                       class="whitespace-nowrap inline-block px-5 uppercase"
                     >
                         ENGAGEMENTS 2027
                     </a>
