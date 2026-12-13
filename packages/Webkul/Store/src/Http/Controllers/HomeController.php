@@ -68,6 +68,11 @@ class HomeController extends Controller
         return view('store::home.location-sono-ecrans-geants-beamers');
     }
 
+    public function engagements2027()
+    {
+        return view('store::home.engagements-2027');
+    }
+
     public function aPropos(Artiste $artiste)
     {
         $artiste = $artiste->newQuery();
