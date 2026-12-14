@@ -16,7 +16,8 @@
         <div class="grid grid-cols-4 gap-6 max-1060:grid-cols-2 max-md:justify-items-center max-md:gap-x-4">
             <div id="backgroundCard" class="p-4 rounded-lg border border-black">
                 <p class="mt-2">
-                    <!--Dossier complet à télécharger : <a class="!text-[#FFD940]" href="https://blizzardaudioclub.ch/images/engagements-2027/engagements-2027_dossier-complet.pdf" target="_blank">Engagements 2027</a>--><i class="fa-regular fa-file-pdf"></i>
+                    <!--Dossier complet à télécharger : <a class="!text-[#FFD940]" href="https://blizzardaudioclub.ch/images/engagements-2027/engagements-2027_dossier-complet.pdf" target="_blank">Engagements 2027</a>--><a href="https://google.ch" target="_blank" class="fab fa-bandcamp fa-1x fa-inverse mr-4"></a>
+
                 </p>
             </div>
         </div>
