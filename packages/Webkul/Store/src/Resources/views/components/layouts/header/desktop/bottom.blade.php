@@ -399,7 +399,7 @@
                 </div>
             </div>
             <div 
-                class="group relative flex h-[77px] items-center border-b-4 border-transparent hover:border-b-4 hover:border-[#FFD940]"
+                class="group relative flex h-[77px] items-center border-b-4 border-transparent hover:border-b-4 !hover:border-[#FFD940]"
             >
                 <span>
                     <a href="{{ route('store.home.engagements-2027') }}"
