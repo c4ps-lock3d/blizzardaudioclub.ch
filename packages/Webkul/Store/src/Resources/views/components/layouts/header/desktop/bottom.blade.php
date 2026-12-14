@@ -362,7 +362,7 @@
                     <p
                        class="whitespace-nowrap inline-block px-5 uppercase"
                     >
-                        A PROPOS
+                        À PROPOS
                     </p>
                 </span>
                  <div
