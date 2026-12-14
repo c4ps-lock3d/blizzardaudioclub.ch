@@ -454,18 +454,31 @@
                     </ul>
                 </div>
                 <div class="flex items-center justify-between border border-b border-l-0 border-r-0 border-t-0 border-zinc-100 py-3.5 max-sm:py-2.5">
-                <a
-                    href="{{ route('store.home.engagements-2027') }}"
-                    class="flex items-center justify-between"
-                >
-                    ENGAGEMENTS 2027
-                </a>
+                    <a
+                        href="https://blizzardaudioclub.ch/nouveautes-2026"
+                        class="flex items-center justify-between"
+                    >
+                        NOUVEAUTÉS 2026
+                    </a>
 
-                <span
-                    class="cursor-pointer text-2xl icon-arrow-right"
-                >
-                </span>
-            </div>
+                    <span
+                        class="cursor-pointer text-2xl icon-arrow-right"
+                    >
+                    </span>
+                </div>
+                <div class="flex items-center justify-between border border-b border-l-0 border-r-0 border-t-0 border-zinc-100 py-3.5 max-sm:py-2.5">
+                    <a
+                        href="{{ route('store.home.engagements-2027') }}"
+                        class="flex items-center justify-between"
+                    >
+                        ENGAGEMENTS 2027
+                    </a>
+
+                    <span
+                        class="cursor-pointer text-2xl icon-arrow-right"
+                    >
+                    </span>
+                </div>
         </div>
 
         <!-- Localization & Currency Section -->
